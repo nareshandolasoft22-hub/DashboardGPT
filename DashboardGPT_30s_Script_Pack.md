@@ -186,7 +186,7 @@ Voiceover lines below are the revised versions (all score 90+ with `score.py`). 
 | 9-16 | And the AI only reads up to 50 rows of a result, not your whole database. |
 | 16-22 | Uploads are encrypted in transit and at rest. |
 | 22-26 | If you want full control, there's a self-hosted version too. |
-| 26-30 | Read the details at dashboardgpt dot org. |
+| 26-30 | Read the details. The link is below. |
 
 *Keep to the site's own claims. Do not add certifications.*
 
@@ -200,7 +200,7 @@ Voiceover lines below are the revised versions (all score 90+ with `score.py`). 
 | 9-16 | It includes an AI summary of what changed, plus a PDF of the charts. |
 | 16-22 | Your team opens one email instead of waiting on you. |
 | 22-26 | And you can also share any canvas with a public link. |
-| 26-30 | Try the free demo at dashboardgpt dot org. |
+| 26-30 | Try the free demo. The link is below. |
 
 ### Topic 10: Why a data team isn't the only answer | Style: Nobody tells you
 **Hook text:** "No data team? No problem."

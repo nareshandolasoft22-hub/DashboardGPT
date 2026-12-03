@@ -47,12 +47,12 @@ These replace the voiceover lines in the Topic 1 to 7 and Topic 10 tables of `Da
 *Verify this against the live pricing page before posting. The line about "free questions" comes from the site's pricing text.*
 
 ## Topic 8: Is my data used to train AI? (unchanged)
-> Before you upload company data to any AI tool, ask one thing. Is it used to train the model? DashboardGPT says it never uses your data to train models. And the AI only reads up to 50 rows of a result, not your whole database. Uploads are encrypted in transit and at rest. If you want full control, there's a self-hosted version too. Read the details at dashboardgpt dot org.
+> Before you upload company data to any AI tool, ask one thing. Is it used to train the model? DashboardGPT says it never uses your data to train models. And the AI only reads up to 50 rows of a result, not your whole database. Uploads are encrypted in transit and at rest. If you want full control, there's a self-hosted version too. Read the details. The link is below.
 
 ## Topic 9: Scheduled email reports (unchanged)
-> Stop rebuilding the same Monday report by hand. In DashboardGPT, you can schedule an email report that goes out on its own. It includes an AI summary of what changed, plus a PDF of the charts. Your team opens one email instead of waiting on you. And you can also share any canvas with a public link. Try the free demo at dashboardgpt dot org.
+> Stop rebuilding the same Monday report by hand. In DashboardGPT, you can schedule an email report that goes out on its own. It includes an AI summary of what changed, plus a PDF of the charts. Your team opens one email instead of waiting on you. And you can also share any canvas with a public link. Try the free demo. The link is below.
 
-*Topics 8 and 9 still end with the URL rather than "The link is below." Both pass as written.*
+*Topics 8 and 9 now end with "The link is below," matching the other topics.*
 
 ## Topic 10: No data team
 > DashboardGPT is built for small teams with no data team and a pile of spreadsheets. The old way has six steps: find the data, learn the schema, write SQL, build the chart, make a dashboard, then interpret it. DashboardGPT skips straight to the last step. You ask, and it answers with a chart. Now it works with CSV and Excel, or your own PostgreSQL, MySQL, or MongoDB database. Second, the free plan gives you 100 AI credits a month. Start free. The link is below.
